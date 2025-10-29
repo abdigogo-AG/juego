@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensor Espacial - Juego de Nave</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="encabezado">
+        <h1 class="titulo-juego"> DEFENSOR DE LA TIERRA</h1>
+        <p>Protege la Tierra de los asteroides alienigenas</p>
+    </div>
+
+    <div class="contenedor-juego">
+        <div class="tablero-juego">
+            <canvas id="canvas-juego" width="800" height="600"></canvas>
+            <div id="juego-terminado" class="juego-terminado">
+                <h2>JUEGO TERMINADO</h2>
+                <p id="puntuacion-final">Puntuacion: 0</p>
+                <button class="boton" onclick="reiniciarJuego()">Jugar Otra Vez</button>
+            </div>
+        </div>
+
+        <div class="panel-control">
+            <div class="puntuacion">
+                <div>Puntuación: <span id="puntuacion">0</span></div>
+                <div>Vidas: <span id="vidas">3</span></div>
+                <div>Nivel: <span id="nivel">1</span></div>
+            </div>
+
+            <div class="controles">
+                <button class="boton" onclick="iniciarJuego()">Iniciar Juego</button>
+                <button class="boton" onclick="pausarJuego()">Pausar/Reanudar</button>
+                <button class="boton" onclick="reiniciarJuego()">Reiniciar Juego</button>
+            </div>
+
+
+            <div class="instrucciones">
+                <h4>Controles:</h4>
+                <p>← → : Mover nave</p>
+                <p>ESPACIO : Disparar</p>
+                <p>P : Pausar juego</p>
+                <br>
+                <h4>Objetivo:</h4>
+                <p>Destruye los asteroides antes de que lleguen al suelo.</p>
+                <p>Gana puntos por cada asteroide destruido.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
